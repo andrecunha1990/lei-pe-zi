@@ -9,5 +9,5 @@ nav{display:flex;gap:16px}nav a{text-decoration:none;font-weight:600}.langs butt
 .section{padding:64px 5vw}.section.alt{background:#eef7ee}h2{font-size:clamp(28px,4vw,42px);color:#14532d;margin-top:0}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.grid article{background:#fff;border:1px solid #dceade;border-radius:20px;padding:22px}.grid span{font-size:30px}.grid h3{margin:10px 0 6px}.grid p{line-height:1.5;color:#405448}
 .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px}.shots figure{margin:0;text-align:center;font-weight:700;color:#14532d}.shots figcaption{margin-top:10px}
-.download{text-align:center}.biglogo{width:110px;height:110px;border-radius:24px}footer{padding:28px 5vw;background:#102d1b;color:#fff}footer a{color:#ffd23f}
+.download{text-align:center}.download .cta{justify-content:center}.biglogo{width:110px;height:110px;border-radius:24px}footer{padding:28px 5vw;background:#102d1b;color:#fff}footer a{color:#ffd23f}
 @media(max-width:800px){nav{display:none}.hero{grid-template-columns:1fr;padding-top:42px}.top{flex-wrap:wrap}}
